@@ -1,0 +1,100 @@
+{
+  "target_designation": "Columba-Euclid-1 (Euclid J054202.9-412637)",
+  "ra_icrs_deg": 85.512078,
+  "dec_icrs_deg": -41.443763,
+  "euclid_tile_index": 102028223,
+  "audit_utc": "2026-12-20T06:06:00Z",
+  "prior_discovery_matches": 0,
+  "priority_status": "PROVISIONAL_ZERO_UNEQUIVOCAL_PRIOR_SYSTEM_MATCHES_SIMBAD_PENDING",
+  "checks": [
+    {
+      "archive": "Pace LVDB (16 CSV tables with coordinates: 2864 rows / 1600 distinct keys)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "Euclid Collaboration: Gatto et al. 2026 (arXiv:2611.16025, 3 UFSS + 12 LVDw)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "Euclid DR1 Fornax 7 (arXiv:2609.14535), Eridanus VI (arXiv:2612.10813), M81 Halo (arXiv:2612.17248)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "VizieR CfA Harris GC (VII/202), Baumgardt GC (J/MNRAS/478/1520)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "VizieR CfA Hunt & Reffert (J/A+A/673/A114), Cantat-Gaudin (J/A+A/640/A1), Bica (J/AJ/157/12)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "VizieR CfA HyperLEDA (VII/237), NGC/IC 2000 (VII/118), Karachentsev LVG (J/AJ/145/101), ELVES (J/ApJ/933/47)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "VizieR CfA DES-LSB (J/ApJS/252/18), SMDG (J/ApJS/267/27)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "NED TAP (objdir full cone < 180 arcsec, 175 rows)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_SYSTEM_HITS",
+      "nearest_source": "WISEA J054203.84-412642.3 at 11.67 arcsec (near red background galaxy ID 34; zero galaxies with spectroscopic z or cataloged stellar systems)."
+    },
+    {
+      "archive": "ESA Gaia DR3 & DR4 (gaiadr3/gaiadr4.gaia_source < 180 arcsec)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_CORE_HITS",
+      "notes": "56 (DR3) / 57 (DR4) rows within 180 arcsec; nearest Gaia star at 35.65 arcsec; zero core parallaxes/PMs."
+    },
+    {
+      "archive": "GALEX AIS (II/335/galex_ais < 180 arcsec) & HIPASS HI (VIII/73/hicat < 900 arcsec)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_CORE_HITS",
+      "notes": "Nearest GALEX AIS source at 113.38 arcsec; absence of shallow UV does not exclude faint or high-z star formation."
+    },
+    {
+      "archive": "DES DR2 (II/371/des_dr2 < 60 arcsec, 127 rows) & Legacy DR10 Tractor (< 12 arcsec, 12 rows)",
+      "radius_arcsec": 60,
+      "hits": 4,
+      "status": "CHECKED_SECOND_FACILITY_COMPONENT_MATCHES",
+      "notes": "4 brightest individual core sources of the 18-source sample matched in DES DR2 within 0.037-0.217 arcsec (IDs 4, 10, 22, 24); zero cataloged system."
+    },
+    {
+      "archive": "GitHub macrogrants/skydex (28961 paths + 50/50 open PRs + local releases/skydex)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "Zenodo API & arXiv literature sweep (incl. direct LaTeX of 2026 Euclid DR1 dwarf papers)",
+      "radius_arcsec": 180,
+      "hits": 0,
+      "status": "CHECKED_ZERO_HITS"
+    },
+    {
+      "archive": "SIMBAD (CDS Strasbourg HTTP/TAP & Harvard CfA mirror)",
+      "radius_arcsec": 180,
+      "hits": null,
+      "status": "PENDING_SERVICE_OUTAGE",
+      "notes": "Re-checked live 2026-12-20 UTC: CDS sim-coo/TAP returned HTTP 404; CfA sim-coo timed out. Explicitly NOT counted as zero."
+    }
+  ]
+}
